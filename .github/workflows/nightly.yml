@@ -47,7 +47,7 @@ jobs:
           # Artifact name. If the `archive` input is `false`, the name of the file uploaded will be the artifact name.
           name: build-zip
           # A file, directory or wildcard pattern that describes what to upload.
-          path:  build/image/*.zip
+          path:  build/image/*x86_64*.zip
           overwrite: true
           archive: false
 
